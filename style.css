@@ -1,0 +1,42 @@
+body{
+margin-left: 610px;
+}
+
+.red{
+    color: red;
+}
+
+.blue{
+    color: blue;
+}
+
+.btn{
+    color:black;
+    background-color: rgb(248, 53, 53);
+    
+}
+
+.btn1{
+    color:black;
+     background-color: rgb(4, 114, 240);
+}
+.ddd{
+    color: rgb(208, 190, 163);
+    background-color: aquamarine;
+    border-radius: 20px;
+    padding: 15px;
+    font-size: 20px;
+    box-shadow: rgb(63, 63, 63);
+}
+.hidden{
+    display: none;
+}
+
+.show{
+display: flex;
+}
+
+.ul{
+margin-top: 60px;
+font-size: 30px;
+}
